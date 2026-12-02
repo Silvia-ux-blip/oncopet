@@ -40,26 +40,71 @@ ROJO = "#c0392b"
 
 st.markdown("""
 <style>
-    .titulo {font-size: 2.2rem; font-weight: 700; margin-bottom: 0;}
-    .subtitulo {color: #666; font-size: 1.05rem; margin-top: 0;}
-    .tarjeta {background: #f7f7f9; border-radius: 14px; padding: 1.2rem 1.4rem;
-              border: 1px solid #e6e6ea;}
-    .prob {font-size: 3rem; font-weight: 800; line-height: 1;}
-    .barra {background: #e9e9ee; border-radius: 10px; height: 16px; overflow: hidden;}
-    .barra > div {height: 16px; border-radius: 10px;}
-    .aviso {background: #fff4e5; border-left: 5px solid #e67e22; padding: 0.8rem 1rem;
-            border-radius: 6px; font-size: 0.95rem;}
-    .ok {color: #1e8449; font-weight: 700;}
-    .mal {color: #c0392b; font-weight: 700;}
-    div[data-testid="stButton"] > button {
-        border-radius: 9px;
-        border: 1px solid #d9d9e0;
-        font-weight: 600;
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700&display=swap');
+
+    html, body, [class*="css"] {
+        font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
     }
-    div[data-testid="stButton"] > button:hover {
-        border-color: #c0392b;
-        color: #c0392b;
-    }
+    .block-container {padding-top: 2.2rem; padding-bottom: 3rem; max-width: 1180px;}
+    h1, h2, h3, h4 {font-family: 'Sora', 'Inter', sans-serif; color: #0f172a;
+                    letter-spacing: -0.01em;}
+
+    /* cabecera */
+    .hero {position: relative; padding: 1.6rem 1.9rem; border-radius: 18px;
+           margin-bottom: 1.4rem; overflow: hidden; border: 1px solid #e3e9f2;
+           background: radial-gradient(120% 150% at 0% 0%, #e7f5f2 0%, #f4f7fb 48%, #ffffff 100%);}
+    .hero::after {content: ""; position: absolute; right: -70px; top: -80px; width: 260px;
+                  height: 260px; background: radial-gradient(circle, rgba(15,118,110,0.18),
+                  transparent 65%);}
+    .titulo {font-family: 'Sora', sans-serif; font-size: 2.3rem; font-weight: 700;
+             margin: 0; color: #0b3b38;}
+    .subtitulo {color: #4b5563; font-size: 1.02rem; margin: 0.35rem 0 0 0;
+                max-width: 46rem;}
+
+    /* tarjetas de contenido */
+    .tarjeta {background: #ffffff; border-radius: 16px; padding: 1.2rem 1.4rem;
+              border: 1px solid #e6ebf3;
+              box-shadow: 0 10px 24px -18px rgba(15, 23, 42, 0.45);}
+    .prob {font-size: 3rem; font-weight: 800; line-height: 1;
+           font-variant-numeric: tabular-nums;}
+    .barra {background: #eef1f6; border-radius: 999px; height: 14px; overflow: hidden;}
+    .barra > div {height: 14px; border-radius: 999px;}
+    .aviso {background: #fff7ed; border-left: 4px solid #f59e0b; padding: 0.85rem 1rem;
+            border-radius: 10px; font-size: 0.95rem; color: #7c2d12;}
+    .ok {color: #15803d; font-weight: 700;}
+    .mal {color: #b91c1c; font-weight: 700;}
+
+    /* botones */
+    div[data-testid="stButton"] > button {border-radius: 10px; border: 1px solid #dbe2ec;
+        font-weight: 600; background: #ffffff; transition: all 0.15s ease;}
+    div[data-testid="stButton"] > button:hover {border-color: #0f766e; color: #0f766e;
+        transform: translateY(-1px);
+        box-shadow: 0 6px 14px -10px rgba(15, 118, 110, 0.65);}
+    div[data-testid="stButton"] > button[kind="primary"] {background: #0f766e;
+        border-color: #0f766e; color: #ffffff;}
+
+    /* tarjetas de la galería (contenedores con borde) */
+    div[data-testid="stVerticalBlockBorderWrapper"] {background: #ffffff;
+        border-radius: 16px; border: 1px solid #e6ebf3 !important;
+        box-shadow: 0 10px 22px -20px rgba(15, 23, 42, 0.5);
+        transition: transform 0.18s ease, box-shadow 0.18s ease;}
+    div[data-testid="stVerticalBlockBorderWrapper"]:hover {transform: translateY(-2px);
+        box-shadow: 0 16px 30px -20px rgba(15, 23, 42, 0.55);}
+
+    /* imágenes y métricas */
+    div[data-testid="stImage"] img {border-radius: 10px;}
+    div[data-testid="stMetric"] {background: #ffffff; border: 1px solid #e6ebf3;
+        border-radius: 14px; padding: 0.9rem 1rem;
+        box-shadow: 0 10px 22px -22px rgba(15, 23, 42, 0.45);}
+    div[data-testid="stMetricValue"] {font-weight: 700; color: #0f172a;}
+    div[data-testid="stCaptionContainer"] p {color: #6b7280;}
+
+    /* barra lateral */
+    section[data-testid="stSidebar"] {background: linear-gradient(180deg, #f8fafc 0%,
+        #eef4f3 100%); border-right: 1px solid #e6ebf3;}
+    section[data-testid="stSidebar"] .block-container {padding-top: 1.4rem;}
+
+    a {color: #0f766e;}
 </style>
 """, unsafe_allow_html=True)
 
@@ -424,11 +469,16 @@ with st.sidebar:
     """, unsafe_allow_html=True)
     st.divider()
     st.caption("Proyecto de fin de carrera · 2026")
+    st.markdown("[Código y memoria en GitHub]"
+                "(https://github.com/Silvia-ux-blip/oncopet)")
 
-st.markdown('<p class="titulo">OncoPET</p>', unsafe_allow_html=True)
-st.markdown('<p class="subtitulo">Detección asistida de cáncer en PET de cuerpo entero '
-            'con aprendizaje profundo</p>', unsafe_allow_html=True)
-st.write("")
+st.markdown("""
+<div class="hero">
+    <p class="titulo">OncoPET</p>
+    <p class="subtitulo">Detección asistida de cáncer en PET de cuerpo entero con
+    aprendizaje profundo</p>
+</div>
+""", unsafe_allow_html=True)
 
 if pagina == "Demo":
     pagina_demo()
