@@ -2,7 +2,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.12-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c.svg)](https://pytorch.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-app-ff4b4b.svg)](https://streamlit.io/)
+[![Streamlit](https://img.shields.io/badge/Demo-oncopet-ff4b4b.svg)](https://oncopet-vmeierdeyvwenkrrofguu2.streamlit.app/)
 [![Licencia: MIT](https://img.shields.io/badge/Licencia-MIT-yellow.svg)](LICENSE)
 [![Datos: CC BY 4.0](https://img.shields.io/badge/Datos-CC%20BY%204.0-lightgrey.svg)](https://doi.org/10.7937/gkr0-xv29)
 
@@ -14,7 +14,8 @@ la probabilidad de que un paciente tenga lesiones cancerosas. Está pensada como
 concepto y como material de presentación de un proyecto de fin de carrera: se abre con un
 enlace, no requiere instalar nada y permite probar casos reales con un par de clics.
 
-**Demo:** _pendiente de publicar en Streamlit Community Cloud_ (`https://<usuario>-<repo>.streamlit.app`).
+**Demo:** <https://oncopet-vmeierdeyvwenkrrofguu2.streamlit.app/> — se abre en el navegador,
+sin instalar nada.
 
 ---
 
@@ -221,6 +222,10 @@ Se abre en `http://localhost:8501`.
 
 ## Desplegar en Streamlit Cloud
 
+La app ya está publicada en
+<https://oncopet-vmeierdeyvwenkrrofguu2.streamlit.app/> desde el repositorio
+`Silvia-ux-blip/oncopet`. Para replicarla desde cero:
+
 1. Crea un repositorio **público** en GitHub (por ejemplo, `oncopet`) y sube este
    proyecto. Como el historial ya está creado en local, basta con:
 
@@ -237,9 +242,9 @@ Se abre en `http://localhost:8501`.
 5. **Deploy**. La primera compilación tarda unos minutos porque instala PyTorch (wheel
    de CPU, ~200 MB).
 
-La app queda disponible en un enlace del tipo `https://<usuario>-<repo>.streamlit.app`.
-Ese es el enlace que se comparte con los examinadores: no necesitan cuenta ni instalar
-nada.
+Cada vez que se suba un commit a `main`, Streamlit Cloud reinstala y actualiza la app
+automáticamente. Ese enlace es el que se comparte con los examinadores: no necesitan
+cuenta ni instalar nada.
 
 > El modelo pesa ≈43 MB. GitHub permite archivos de hasta 100 MB por `git push`, pero la
 > subida por la web tiene un límite de 25 MB: **usa `git push`**, no arrastres el modelo
