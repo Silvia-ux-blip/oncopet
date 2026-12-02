@@ -233,7 +233,7 @@ Se abre en `http://localhost:8501`.
 2. Entra en [share.streamlit.io](https://share.streamlit.io/) con la cuenta de GitHub.
 3. **New app** → elige repositorio, rama `main` y fichero principal
    `app/streamlit_app.py`.
-4. En *Advanced settings*, selecciona Python 3.12.
+4. En *Advanced settings*, selecciona Python 3.12 (también funciona con 3.13).
 5. **Deploy**. La primera compilación tarda unos minutos porque instala PyTorch (wheel
    de CPU, ~200 MB).
 
@@ -246,7 +246,8 @@ nada.
 > desde el navegador.
 
 > `requirements.txt` fuerza el wheel de CPU de PyTorch para evitar dependencias CUDA y
-> mantener el despliegue ligero.
+> mantener el despliegue ligero. Usa `torch 2.7.1`, que tiene ruedas para Python 3.12 y
+> 3.13, de modo que la app compila sea cual sea la versión que elija la plataforma.
 
 ---
 

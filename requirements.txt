@@ -1,10 +1,12 @@
 # Dependencias de la aplicación (Streamlit Cloud instala solo este archivo).
 # Se fuerza el wheel de CPU de PyTorch para no arrastrar CUDA.
+# torch 2.7.1 tiene ruedas para Python 3.9-3.13, así que sirve tanto si la nube
+# usa Python 3.12 como 3.13.
 --extra-index-url https://download.pytorch.org/whl/cpu
 
 streamlit==1.41.1
-torch==2.5.1+cpu
-torchvision==0.20.1+cpu
 numpy==2.2.1
 Pillow==11.1.0
 matplotlib==3.10.0
+torch==2.7.1+cpu
+torchvision==0.22.1+cpu
