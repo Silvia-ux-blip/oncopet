@@ -1,0 +1,7 @@
+# Dependencias completas (preparación de datos, entrenamiento y app).
+-r requirements.txt
+
+pandas==2.3.3
+scikit-learn==1.9.1
+pydicom==3.0.2
+idc-index==0.13.5

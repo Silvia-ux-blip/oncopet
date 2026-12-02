@@ -1,0 +1,10 @@
+# Dependencias de la aplicación (Streamlit Cloud instala solo este archivo).
+# Se fuerza el wheel de CPU de PyTorch para no arrastrar CUDA.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+streamlit==1.41.1
+torch==2.5.1+cpu
+torchvision==0.20.1+cpu
+numpy==2.2.1
+Pillow==11.1.0
+matplotlib==3.10.0

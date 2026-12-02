@@ -1,0 +1,25 @@
+# Entorno y cachés
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Datos pesados (no se suben al repo)
+datos_dicom/
+imagenes_2d/
+.sf/
+
+# Resultados intermedios grandes
+resultados/*.npy
+resultados/*.npz
+resultados/cv_log.txt
+resultados/entrenamiento_log.txt
+resultados/gradcam/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Historial de exploración (se conserva en local, no en el repo)
+legacy/

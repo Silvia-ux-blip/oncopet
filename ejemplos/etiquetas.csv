@@ -1,0 +1,25 @@
+archivo,clase,probabilidad,prediccion,acierto
+positivo/positivo_01.png,positivo,1.0,cáncer,True
+positivo/positivo_02.png,positivo,1.0,cáncer,True
+positivo/positivo_03.png,positivo,0.999,cáncer,True
+positivo/positivo_04.png,positivo,0.999,cáncer,True
+positivo/positivo_05.png,positivo,0.614,no cáncer,False
+positivo/positivo_06.png,positivo,0.577,no cáncer,False
+positivo/positivo_07.png,positivo,0.431,no cáncer,False
+positivo/positivo_08.png,positivo,0.999,cáncer,True
+positivo/positivo_09.png,positivo,0.97,cáncer,True
+positivo/positivo_10.png,positivo,0.976,cáncer,True
+positivo/positivo_11.png,positivo,0.995,cáncer,True
+positivo/positivo_12.png,positivo,0.999,cáncer,True
+negativo/negativo_01.png,negativo,0.0,no cáncer,True
+negativo/negativo_02.png,negativo,0.001,no cáncer,True
+negativo/negativo_03.png,negativo,0.001,no cáncer,True
+negativo/negativo_04.png,negativo,0.002,no cáncer,True
+negativo/negativo_05.png,negativo,0.643,no cáncer,True
+negativo/negativo_06.png,negativo,0.459,no cáncer,True
+negativo/negativo_07.png,negativo,0.918,cáncer,False
+negativo/negativo_08.png,negativo,0.008,no cáncer,True
+negativo/negativo_09.png,negativo,0.008,no cáncer,True
+negativo/negativo_10.png,negativo,0.046,no cáncer,True
+negativo/negativo_11.png,negativo,0.057,no cáncer,True
+negativo/negativo_12.png,negativo,0.096,no cáncer,True
